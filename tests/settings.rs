@@ -24,7 +24,10 @@ fn every_setting_has_a_stable_name_and_parses_back() {
 #[test]
 fn the_default_setting_is_the_historic_one() {
     assert_eq!(Setting::DEFAULT, Setting::Historic);
-    assert_eq!(Setting::parse(Setting::DEFAULT.name()), Some(Setting::Historic));
+    assert_eq!(
+        Setting::parse(Setting::DEFAULT.name()),
+        Some(Setting::Historic)
+    );
 }
 #[test]
 fn settings_look_different_from_each_other_in_both_backdrops() {
