@@ -89,6 +89,8 @@ impl Setting {
         Self::Underwater,
         Self::Underground,
     ];
+    /// The environment used when no setting is given.
+    pub const DEFAULT: Self = Self::Historic;
     /// Stable setting spelling.
     pub fn name(self) -> &'static str {
         match self {

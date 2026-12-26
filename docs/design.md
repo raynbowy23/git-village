@@ -75,14 +75,14 @@ One mood per run, chosen by ordered rules on the day that just ended. The first 
 
 ## Settings
 
-`--setting` chooses among seven settings, with `earth` as the default. A setting supplies colors, materials, vehicle skins, what grows on open ground, and a little of its own motion, without touching layout or the data. Every setting draws the same plots, streets and agents from the same snapshot. Buildings keep their language's hue, mixed with a share of the setting's material so they belong there. A setting changes what the city looks like and how nature behaves, never what the data says.
+`--setting` chooses among seven settings, with `historic` as the default. A setting supplies colors, materials, vehicle skins, what grows on open ground, and a little of its own motion, without touching layout or the data. Every setting draws the same plots, streets and agents from the same snapshot. Buildings keep their language's hue, mixed with a share of the setting's material so they belong there. A setting changes what the city looks like and how nature behaves, never what the data says.
 
 | Setting | Ground and backdrop | Materials | Vehicles | Nature in motion |
 | --- | --- | --- | --- | --- |
-| `earth` (default) | Grass island, sandy shore, sea, soft sky | Brick, plaster, tile | Cars | Drifting clouds, birds, swaying trees |
+| `historic` (default) | Fields at a warm dusk | Timber, stone | Carts | Smoke, flags, grazing sheep |
+| `earth` | Grass island, sandy shore, sea, soft sky | Brick, plaster, tile | Cars | Drifting clouds, birds, swaying trees |
 | `sky` | Green island on a pale rock underside, sea of cloud | White stone, brass | Floating airships | Clouds, streams spilling over the edge |
 | `mars` | Red regolith with boulders, butterscotch sky, twin moons | Habitat metal | Rovers | Dust devils, blowing dust |
-| `historic` | Fields at a warm dusk | Timber, stone | Carts | Smoke, flags, grazing sheep |
 | `futuristic` | Dark plaza with a neon grid and pylons, violet sky, distant skyline | Glass, chrome | Hovering cars | Flickering holograms, drifting lights |
 | `underwater` | Sand floor with kelp, blue gradient, light shafts | Coral, glass | Small submarines | Fish schools, rising bubbles |
 | `underground` | Cavern floor with crystals, stalactites, darkness | Cut stone | Mine carts | Glinting crystals, water drips, bats |

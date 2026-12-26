@@ -12,7 +12,7 @@ inputs:
     default: village
   setting:
     description: Environment to draw; earth, sky, mars, historic, futuristic, underwater, or underground.
-    default: earth
+    default: historic
   token:
     description: GitHub token; private commits are always excluded.
     default: ${{ github.token }}

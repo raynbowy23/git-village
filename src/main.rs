@@ -65,7 +65,7 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
         [command, input, rest @ ..] if command == "render" && !input.starts_with('-') => {
             let mut destination = None;
             let mut backdrop = Backdrop::None;
-            let mut setting = Setting::Earth;
+            let mut setting = Setting::DEFAULT;
             let mut chunks = rest.chunks_exact(2);
             for pair in &mut chunks {
                 match pair[0].as_str() {
